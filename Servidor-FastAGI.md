@@ -133,5 +133,6 @@ vim /etc/exports
 ```
 
 **restart servicio**
+```bash
 sudo systemctl restart nfs-kernel-server
-
+```
