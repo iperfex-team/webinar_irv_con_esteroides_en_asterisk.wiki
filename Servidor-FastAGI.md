@@ -3,7 +3,7 @@ Pantalla de inicio de Debian.
 ![debian28.png](https://github.com/iperfex-team/curso-asterisk-docker/blob/master/images/debian28.png)
 
 
-Nos logueamos por SSH usando el usuario root y clave curso
+Nos logueamos con el usuario que creamos.
 
 
 ## Paquetes instalados
