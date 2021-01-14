@@ -1,6 +1,6 @@
 Pantalla de inicio de Debian.  
 
-![debian28.png](https://github.com/iperfex-team/curso-asterisk-docker/blob/master/images/debian28.png)
+![debian_console.png](https://raw.githubusercontent.com/iperfex-team/webinar_irv_con_esteroides_en_asterisk/main/debian_console.png)
 
 
 Nos logueamos con el usuario que creamos.
@@ -31,7 +31,7 @@ Ejecutamos los siguientes comandos.
 
 ```bash
 apt update
-apt -y install vim curl screen mc git unzip net-tools links2 sudo nmap make mycli
+apt -y install vim curl screen mc git unzip net-tools links2 sudo nmap make mycli nfs-kernel-server
 ```
 
 ## Acceso ssh con root (por default esta desactivado)
