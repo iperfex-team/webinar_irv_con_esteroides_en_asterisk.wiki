@@ -46,7 +46,7 @@ include => ivr-escuela-demo
 
 ## Recargamos configuración Asterisk
 ```bash
-asterisk -rx "dialplan reload
+asterisk -rx "dialplan reload"
 ```
 
 ## Creamos contexto para Music on Hold
