@@ -1,3 +1,13 @@
+Para realizar la demo vamos a tener que seguir estos 6 puntos.
+
+1. Instalar cliente NFS.
+2. Configurar fstab para montar automáticamente el volumen.
+3. Modificamos y creamos contexto.
+4. Creamos contexto para Music on Hold.
+5. Creamos una extension SIP.
+6. Llamada al IVR.
+
+
 ## Instalamos cliente NFS
 ```bash
 yum -y install nfs-utils
