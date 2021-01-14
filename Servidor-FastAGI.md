@@ -105,3 +105,24 @@ export LC_MESSAGES=C
 export LC_ALL=C
 ```
 
+
+## clonamos repositorio GIT y desplegamos Deploy
+
+```bash
+cd /root/ 
+git clone https://github.com/iperfex-team/webinar_irv_con_esteroides_en_asterisk.git
+cd /root/webinar_irv_con_esteroides_en_asterisk/
+docker-compose up -d
+```
+
+## Configuración Servidor NFS (para compartir los audios)
+
+vim /etc/exports
+
+```bash
+/root/webinar_irv_con_esteroides_en_asterisk/audio        172.16.0.57(rw,sync,no_root_squash,no_subtree_check)
+```
+
+**restart servicio **
+sudo systemctl restart nfs-kernel-server
+
