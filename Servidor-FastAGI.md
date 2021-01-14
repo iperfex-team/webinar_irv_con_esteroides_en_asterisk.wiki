@@ -123,6 +123,6 @@ vim /etc/exports
 /root/webinar_irv_con_esteroides_en_asterisk/audio        172.16.0.57(rw,sync,no_root_squash,no_subtree_check)
 ```
 
-**restart servicio **
+**restart servicio**
 sudo systemctl restart nfs-kernel-server
 
