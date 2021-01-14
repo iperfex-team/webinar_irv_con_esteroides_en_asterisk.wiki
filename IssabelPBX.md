@@ -56,5 +56,6 @@ directory => /audio/hold
 
 ## Llamada al IVR
 
-Por último llamamos a la extension 2324 desde el Zoiper o cualquier otro Softphone o Hardphone
+Por último llamamos a la extension **2324** desde el **Zoiper** o cualquier otro Softphone o Hardphone
 
+![Zoiper](https://raw.githubusercontent.com/iperfex-team/webinar_irv_con_esteroides_en_asterisk/main/zoiper.png)
