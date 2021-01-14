@@ -45,7 +45,7 @@ sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd
 ```bash
 curl -fsSL https://get.docker.com -o get-docker.sh
 sh get-docker.sh
-sudo usermod -aG docker curso
+sudo usermod -aG docker TU_USUARIO
 docker info
 ```
 ## Customización docker
